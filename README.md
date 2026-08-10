@@ -37,16 +37,8 @@ src="https://img.shields.io/github/followers/sonnyllarena-git?logo=github&style=
 
 <b>My GitHub Stats</b>
 
-<a href="http://www.github.com/sonnyllarena-git"><img src="https://github-readme-stats.vercel.app/api?username=sonnyllarena-git&show_icons=true&hide=&count_private=true&title_color=ef4444&text_color=ffffff&icon_color=ffffff&bg_color=1c1917&hide_border=true&show_icons=true" alt="sonnyllarena-git's GitHub stats" /></a>
-
 <a href="http://www.github.com/sonnyllarena-git"><img src="https://github-readme-streak-stats.herokuapp.com/?user=sonnyllarena-git&stroke=ffffff&background=1c1917&ring=ef4444&fire=ef4444&currStreakNum=ffffff&currStreakLabel=ef4444&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" /></a>
-
-<a href="https://github.com/sonnyllarena-git" align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sonnyllarena-git&langs_count=10&title_color=ef4444&text_color=ffffff&icon_color=ffffff&bg_color=1c1917&hide_border=true&locale=en&custom_title=Top%20%Languages" alt="Top Languages" /></a>
 
 <b>Top Repositories</b>
 
-<div width="100%" align="center"><a href="https://github.com/sonnyllarena-git/https://github.com/sonnyllarena-git/expenses-tracker-app" align="left"><img align="left" width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=sonnyllarena-git&repo=https://github.com/sonnyllarena-git/expenses-tracker-app&title_color=ef4444&text_color=ffffff&icon_color=ffffff&bg_color=1c1917&hide_border=true&locale=en" /></a><a href="https://github.com/sonnyllarena-git/https://github.com/sonnyllarena-git/dental-clinic-crm" align="right"><img align="right" width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=sonnyllarena-git&repo=https://github.com/sonnyllarena-git/dental-clinic-crm&title_color=ef4444&text_color=ffffff&icon_color=ffffff&bg_color=1c1917&hide_border=true&locale=en" /></a></div><br /><br /><br /><br /><br /><br /><br />
-
-<br /><br /><br /><br /><br />
-
-<div width="100%" align="center"><a href="https://github.com/sonnyllarena-git/https://github.com/sonnyllarena-git/restaurant-pos-system-app" align="left"><img align="left" width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=sonnyllarena-git&repo=https://github.com/sonnyllarena-git/restaurant-pos-system-app&title_color=ef4444&text_color=ffffff&icon_color=ffffff&bg_color=1c1917&hide_border=true&locale=en" /></a><a href="https://github.com/sonnyllarena-git/https://github.com/sonnyllarena-git/tcp-onboarding-app" align="right"><img align="right" width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=sonnyllarena-git&repo=https://github.com/sonnyllarena-git/tcp-onboarding-app&title_color=ef4444&text_color=ffffff&icon_color=ffffff&bg_color=1c1917&hide_border=true&locale=en" /></a></div>
+<div width="100%" align="center"></div><br /><br /><br /><br /><br /><br /><br />
